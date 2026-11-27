@@ -315,10 +315,21 @@ Starting Balance: 2293.39 ILS transferred from Adam Yaron on April 2, 2021.
 | September 25th, 2026  | -250     | 1914.23  | Anton- cleaning Sep 25    |
 | September 24th, 2026  | -70.90   | 1843.33  | Electricity bill Sep 26   | 
 | September 25th, 2026  | -        | 1843.33  | Paid Anton 2500 shekel for May 8, Jun 5, Jun 19, Jul 3, Jul 16, Jul 31, Aug 14, Aug 28, Sep 11, Sep 25 |
-
+| October 9th, 2026     | -250     | 1593.33  | Anton - cleaning Oct 9 |      
+| October 23th, 2026    | -250     | 1343.33  | Anton - cleaning Oct 23 |
+| Nov 6, 2026           | -        | 1343.33  | No cleaning on this day |
+| November 20th, 2026   | -250     | 1093.33  | Anton - cleaning Nov 20 |
+| November 27th, 2026   | -75.34   | 1017.99  | Electricity bill Nov 26 |
 
 
 # Documents
+
+
+## Electricity receipt - September 2026
+
+![](elec-receipt-Nov-26.png)
+
+![](elec-bill-Nov-26.png)
 
 
 ## Electricity receipt - September 2026
