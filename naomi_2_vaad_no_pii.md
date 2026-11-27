@@ -325,7 +325,7 @@ Starting Balance: 2293.39 ILS transferred from Adam Yaron on April 2, 2021.
 # Documents
 
 
-## Electricity receipt - September 2026
+## Electricity receipt - November 2026
 
 ![](elec-receipt-Nov-26.png)
 
